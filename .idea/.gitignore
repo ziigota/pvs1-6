@@ -1,0 +1,20 @@
+# Node
+node_modules/
+
+# Vite
+dist/
+.vite/
+
+# Env files
+.env
+.env.*
+
+# Logs
+*.log
+
+# WebStorm / IntelliJ
+.idea/
+shelf/
+workspace.xml
+httpRequests/
+

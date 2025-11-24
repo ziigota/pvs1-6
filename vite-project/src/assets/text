@@ -1,0 +1,13 @@
+// Функция удаления
+    const handleDelete = (id) => {
+        setItems(prev => prev.filter(item => item.id !== id));
+    };
+
+<ul>
+                {items.map(item => (
+                    <li key={item.id}>
+                        {item.text}
+                        <button onClick={() => handleDelete(item.id)}>Удалить</button>
+                    </li>
+                ))}
+            </ul>
